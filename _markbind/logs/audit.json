@@ -6,11 +6,6 @@
     "auditLog": "_markbind/logs/audit.json",
     "files": [
         {
-            "date": 1792998676045,
-            "name": "_markbind\\logs\\markbind-2026-10-26.log",
-            "hash": "d24ceaa5d471b363cca0f0f1b7c55fddad48d4b28627efa4d3f2cd4a19d9a6f8"
-        },
-        {
             "date": 1793287018539,
             "name": "_markbind\\logs\\markbind-2026-10-29.log",
             "hash": "e972ffef55beb59665e4a4752de983330ee760eb18fb7d31e1a811c5c47c59ac"
@@ -29,6 +24,11 @@
             "date": 1793894507286,
             "name": "_markbind\\logs\\markbind-2026-11-06.log",
             "hash": "2362ef3be06aef1145583b616ddfd89617d8eef6e5b3c3ce41cfdb5d061176ac"
+        },
+        {
+            "date": 1798081425357,
+            "name": "_markbind\\logs\\markbind-2026-12-24.log",
+            "hash": "a33084bf3e4b42777aeffad9e871622a39e6605ab7132912cded0812f406966b"
         }
     ],
     "hashType": "sha256"
